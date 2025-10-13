@@ -77,7 +77,9 @@ To empower business managers to:
 🧁 Product Strategy: Focus on top-selling drinks like Espresso & Chai
 🕘 Staffing Optimization: Allocate more staff during peak hours (8–11 AM)
 🧭 Location Insight: Despite leading, Hell's Kitchen dropped in performance
-📣 Marketing Opportunities: Consider offers during low-traffic weekdays
+📣 Marketing Opportunities: Consider offers during low-traffic weekdays'
+
+Dashboard view-- https://github.com/ynehaa/Coffee-shop-sales/blob/main/Snapshot%20of%20the%20dashboard.png
 
 
 
