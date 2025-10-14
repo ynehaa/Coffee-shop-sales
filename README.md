@@ -1,6 +1,6 @@
 ☕ Coffee Shop Sales Dashboard – January to April 2023
 
-An interactive dashboard providing a comprehensive overview of coffee shop performance across multiple locations and products during April 2023.
+An interactive dashboard providing a comprehensive overview of coffee shop performance across multiple locations and products during Januay to june 2023.
 
 📌 2. Short Description / Purpose
 
@@ -79,7 +79,8 @@ To empower business managers to:
 🧭 Location Insight: Despite leading, Hell's Kitchen dropped in performance
 📣 Marketing Opportunities: Consider offers during low-traffic weekdays'
 
-Dashboard view-- https://github.com/ynehaa/Coffee-shop-sales/blob/main/Snapshot%20of%20the%20dashboard.png
+Dashboard view-- ![DashBoard Preview](https://github.com/ynehaa/Coffee-shop-sales/blob/main/Snapshot%20of%20the%20dashboard.png)
+
 
 
 
